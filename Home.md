@@ -16,6 +16,7 @@ AddressBook Class: The AddressBook class creates an address book. It also has al
 AddressEntry Class: The AddressEntry class creates one address entry. It gets the first name, last name, street, city, state, zipcode, email and phone to create a new entry.
 
 +Section B: JavaDoc URL: 
+https://estrk467.github.io/VillaEstrella_AddressBook/
 
 +Section C: UML/Design:
 [UML](https://drive.google.com/file/d/1lg7onOKF78kVC53Fxb4yuyusmN8-QfA-/view?usp=sharing)
