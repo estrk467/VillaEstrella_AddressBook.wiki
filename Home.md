@@ -19,6 +19,8 @@ AddressEntry Class: The AddressEntry class creates one address entry. It gets th
 
 +Section C: UML/Design:
 
+<img width="1046" alt="UML" src="https://user-images.githubusercontent.com/73969422/156112760-33124ce0-1b2e-486c-8909-7ab7eca3a55a.png">
+
 +Section D: Working Screenshots:
 +++D.1) Work Instance 1: 
 [Work Instance 1.docx](https://github.com/estrk467/VillaEstrella_AddressBook/files/8158966/Work.Instance.1.docx)
