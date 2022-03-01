@@ -18,7 +18,7 @@ AddressEntry Class: The AddressEntry class creates one address entry. It gets th
 +Section B: JavaDoc URL: 
 
 +Section C: UML/Design:
-![AddressBookApplication UML](https://drive.google.com/file/d/1lg7onOKF78kVC53Fxb4yuyusmN8-QfA-/view?usp=sharing)
+[UML](https://drive.google.com/file/d/1lg7onOKF78kVC53Fxb4yuyusmN8-QfA-/view?usp=sharing)
 
 
 +Section D: Working Screenshots:
