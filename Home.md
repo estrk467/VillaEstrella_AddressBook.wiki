@@ -31,9 +31,10 @@ https://estrk467.github.io/VillaEstrella_AddressBook/
 [UML](https://drive.google.com/file/d/1lg7onOKF78kVC53Fxb4yuyusmN8-QfA-/view?usp=sharing)
 
 ```diff
-+Section D: Working Screenshots:
-```
++**Section D: Working Screenshots**:
+
 +++D.1) Work Instance 1: 
+```
 [Work Instance 1.docx](https://github.com/estrk467/VillaEstrella_AddressBook/files/8158966/Work.Instance.1.docx)
 
 ```diff
