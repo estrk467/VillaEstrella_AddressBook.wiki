@@ -1,6 +1,6 @@
 
 ```diff
-+Section A: Description
+Section A: Description
 ```
 The AddressBookApplication is a program that creates an address book. The user can populate the address from a text file, add a new entry, delete an entry, search for an entry and view all the listings in the address book. 
 
